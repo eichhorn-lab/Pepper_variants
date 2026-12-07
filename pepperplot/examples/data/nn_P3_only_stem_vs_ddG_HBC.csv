@@ -1,0 +1,5 @@
+construct,mutation_class,pairs,dG37,ddGfold,ddG_lig,ddG_lig_std,rel_FImax_lig,si_layer,note
+WT,WT,G-C C-G C-G U-A C-G,-7.02,0.0,0.0,0.1615446786887107,100.0,WT,P3-stem-only (seq-verified)
+P3bpswap,substitution,G-C C-G U-A C-G C-G,-7.02,0.0,0.0677053138792374,0.3183083852730969,70.5455006299861,Other,P3-stem-only (seq-verified)
+G22A-C35U/C23U,substitution,A-U U-G C-G U-A C-G,-2.3200000000000003,4.699999999999999,0.4018705853764146,0.4266415113683218,50.89123591011076,Layer3,P3-stem-only (seq-verified)
+ΔU25-ΔA32/G21.1A-C35.1U,indel/remodel,A-U G-C C-G C-G C-G,-7.4799999999999995,-0.45999999999999996,0.31884047190004594,0.11787871221435489,106.6209779794047,Layer3,P3-stem-only (seq-verified)
