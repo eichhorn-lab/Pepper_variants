@@ -1,0 +1,60 @@
+# Run configuration for the Pepper-HBC530 example (Supplementary Documents 2 and 3).
+# Everything below the fit settings records curation decisions that cannot be
+# inferred from the raw curves alone.
+wt: WT
+nominal_temperature_c: 25.0   # 298.15 K, as stated in the Methods
+
+assays:
+  hbc:
+    sheet: "HBC530 titration"
+    kd_unit: nM
+    fit:                       # binding-only Hill (3 parameters: FImax, KD, n)
+      model: hill_3pl
+      n_min: 0.5
+      n_max: 2.0
+      low_signal_max_rfu: 5000          # max corrected RFU below this -> ND (flat)
+      low_conc_baseline_max_rfu: 5000   # two lowest points both above this -> rejected
+      low_conc_baseline_n_points: 2
+    force_nd:                  # curated flat / non-reproducible curves
+      - "G14A-C43U/ΔC15-ΔG42"
+      - "G39U"
+      - "G39C"
+      - "ΔC15-ΔG42"
+      - "C10G/G11U/U12A"
+      - "G18U"
+      - "G39.1G"
+  mg:
+    sheet: "MgCl2 titration"
+    kd_unit: mM
+    fit:                       # 4-parameter Hill with free (possibly negative) offset
+      model: hill_4pl
+      n_min: 0.05
+      n_max: 5.0
+      allow_negative_fimin: true
+      low_signal_max_rfu: 5000
+    force_nd:
+      - "Pepper-bottom"
+      - "C20G/C37G"
+      - "U19C"
+      - "G14A-C43U/ΔC15-ΔG42"
+      - "ΔU17-ΔG40"
+      - "G39U"
+      - "ΔP3"
+      - "G39C"
+      - "U19A/U38A"
+      - "C15.1G-C41.1C"
+      - "U17.1U/G18A/G39U"
+      - "U17C-G40A/G18A"
+      - "ΔC15-ΔG42"
+      - "C10G/G11U/U12A"
+      - "G18U"
+      - "G39.1G"
+
+# HBC530 curves that rise but do not saturate by the top concentration (3.33 uM):
+# reported as KD > 3.33 uM; Hill n, FImax, dG, ddG, fold and relative FImax are NA,
+# and the matching Mg2+ values are NA.
+unsaturated_hbc:
+  - "Pepper-top"
+  - "G14A-C43U/ΔC15-ΔG42"
+  - "U12.1U/G14C-C43G/C15G-G42C"
+  - "G18U"

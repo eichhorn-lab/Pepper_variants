@@ -1,0 +1,4 @@
+construct,mutation_class,pairs,ddGfold,ddG_lig,ddG_lig_std,si_layer,note
+WT,WT,G-C G-C C-G A-U C-G,0.0,0.0,0.1615446786887107,WT,P1-only (seq-verified)
+C5U,substitution,G-C G-C C-G A-U U-G,1.79,0.413225545142339,0.11873303937823933,Distal,P1-only (seq-verified)
+G2.1A-G47.1U,insertion,G-C G-C A-U C-G A-U C-G,-1.17,0.12997497528145274,0.13476544251469283,Distal,P1 internal A2.1·U47.1 between bp2–bp3 (G1/G2 retained)
